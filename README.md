@@ -70,3 +70,5 @@ node tools/nettest.js
 ## Credits
 
 Built with [Phaser 3](https://phaser.io/) and [PeerJS](https://peerjs.com/), both under the MIT License. Their licenses are in the `lib` folder.
+
+Made by [ebiraam](https://github.com/ebiraam) with help from [Claude](https://claude.com/claude-code), an AI assistant by Anthropic.
