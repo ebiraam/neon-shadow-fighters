@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Neon Shadow Fighters</title>
+<meta name="claude:search" content="A 2D one-on-one fighting game played with the keyboard or a game controller. Two glowing silhouette fighters, Kaze (fast) and Oni (strong), battle on a rainy neon city rooftop, against the computer, a friend on the same keyboard, or a friend online with a room code. Similar in style to Street Fighter.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body { margin: 0; height: 100%; background: #0b0620; overflow: hidden; }
+  #game { width: 100vw; height: 100vh; height: 100dvh; }
+  canvas { display: block; }
+  #loading { position: fixed; inset: 0; display: grid; place-items: center; color: #ffd9ec; font: bold 24px Bahnschrift, "Arial Narrow", sans-serif; pointer-events: none; }
+</style>
+</head>
+<body>
+<div id="game"></div>
+<div id="loading">Loading Neon Shadow Fighters...</div>
+<script src="lib/phaser.min.js"></script>
+<script>window.Phaser || document.write('<script src="https://cdn.jsdelivr.net/npm/phaser@3.90.0/dist/phaser.min.js"><\/script>')</script>
+<script src="js/fighters.js"></script>
+<script src="js/sim.js"></script>
+<script src="js/net.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/figure.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/gamepad.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

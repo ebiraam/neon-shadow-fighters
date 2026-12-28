@@ -1,0 +1,1 @@
+Put cloudflared.exe in this folder to play online. The README explains how.
